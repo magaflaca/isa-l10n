@@ -8,15 +8,15 @@ themselves when this repository changes, and keep working without internet.
 <!-- languages:start -->
 | | Language | Translated | Texts | Updated |
 |---|---|---|---:|---|
-| 🇨🇳 | [简体中文 (Chinese (Simplified))](packs/zh-Hans.json) | ![87%](https://img.shields.io/badge/-87%25-green?style=flat-square) | 7445 / 8500 | 2026-12-08 |
-| 🇫🇷 | [Français (French)](packs/fr.json) | ![87%](https://img.shields.io/badge/-87%25-green?style=flat-square) | 7445 / 8500 | 2026-12-08 |
-| 🇩🇪 | [Deutsch (German)](packs/de.json) | ![87%](https://img.shields.io/badge/-87%25-green?style=flat-square) | 7445 / 8500 | 2026-12-08 |
-| 🇯🇵 | [日本語 (Japanese)](packs/ja.json) | ![87%](https://img.shields.io/badge/-87%25-green?style=flat-square) | 7445 / 8500 | 2026-12-08 |
-| 🇧🇷 | [Português (Brasil) (Portuguese (Brazil))](packs/pt-BR.json) | ![87%](https://img.shields.io/badge/-87%25-green?style=flat-square) | 7445 / 8500 | 2026-12-08 |
-| 🇷🇺 | [Русский (Russian)](packs/ru.json) | ![87%](https://img.shields.io/badge/-87%25-green?style=flat-square) | 7445 / 8500 | 2026-12-08 |
-| 🇪🇸 | [Español (Spanish)](packs/es.json) | ![87%](https://img.shields.io/badge/-87%25-green?style=flat-square) | 7445 / 8500 | 2026-12-08 |
+| 🇨🇳 | [简体中文 (Chinese (Simplified))](packs/zh-Hans.json) | ![85%](https://img.shields.io/badge/-85%25-green?style=flat-square) | 7445 / 8699 | 2026-12-08 |
+| 🇫🇷 | [Français (French)](packs/fr.json) | ![85%](https://img.shields.io/badge/-85%25-green?style=flat-square) | 7445 / 8699 | 2026-12-08 |
+| 🇩🇪 | [Deutsch (German)](packs/de.json) | ![85%](https://img.shields.io/badge/-85%25-green?style=flat-square) | 7445 / 8699 | 2026-12-08 |
+| 🇯🇵 | [日本語 (Japanese)](packs/ja.json) | ![85%](https://img.shields.io/badge/-85%25-green?style=flat-square) | 7445 / 8699 | 2026-12-08 |
+| 🇧🇷 | [Português (Brasil) (Portuguese (Brazil))](packs/pt-BR.json) | ![85%](https://img.shields.io/badge/-85%25-green?style=flat-square) | 7445 / 8699 | 2026-12-08 |
+| 🇷🇺 | [Русский (Russian)](packs/ru.json) | ![85%](https://img.shields.io/badge/-85%25-green?style=flat-square) | 7445 / 8699 | 2026-12-08 |
+| 🇪🇸 | [Español (Spanish)](packs/es.json) | ![85%](https://img.shields.io/badge/-85%25-green?style=flat-square) | 7445 / 8699 | 2026-12-08 |
 
-_8500 texts in the newest IsaClient. This table and `index.json` are rebuilt automatically on every change._
+_8699 texts in the newest IsaClient. This table and `index.json` are rebuilt automatically on every change._
 <!-- languages:end -->
 
 ## Help translate

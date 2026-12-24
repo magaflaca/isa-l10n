@@ -1,7 +1,7 @@
 {
  "format": 1,
  "updated": "2026-12-08T00:00:46Z",
- "texts": 8500,
+ "texts": 8699,
  "languages": [
   {
    "code": "zh-Hans",
@@ -13,8 +13,8 @@
    "sha256": "4c86720ae522dc31361e0f7f14888ac32abd39ad8b66d45c5bc7cde9324945bf",
    "bytes": 594744,
    "translated": 7445,
-   "total": 8500,
-   "percent": 87.6,
+   "total": 8699,
+   "percent": 85.6,
    "updated": "2026-12-08T00:00:46Z"
   },
   {
@@ -27,8 +27,8 @@
    "sha256": "be3288dcd3b3bcbe509214a7c073ed3937308f50be2ca87f788563dfd5c596c1",
    "bytes": 646386,
    "translated": 7445,
-   "total": 8500,
-   "percent": 87.6,
+   "total": 8699,
+   "percent": 85.6,
    "updated": "2026-12-08T00:00:46Z"
   },
   {
@@ -41,8 +41,8 @@
    "sha256": "ccd790c26801103e416c8919321fe6e83acbefd04952bf872b59e1051f9079ab",
    "bytes": 642154,
    "translated": 7445,
-   "total": 8500,
-   "percent": 87.6,
+   "total": 8699,
+   "percent": 85.6,
    "updated": "2026-12-08T00:00:46Z"
   },
   {
@@ -55,8 +55,8 @@
    "sha256": "10b2aa6ba522710f4cf1070b09da040afa6040db0eb0323de84b6a756f902c2e",
    "bytes": 711888,
    "translated": 7445,
-   "total": 8500,
-   "percent": 87.6,
+   "total": 8699,
+   "percent": 85.6,
    "updated": "2026-12-08T00:00:46Z"
   },
   {
@@ -69,8 +69,8 @@
    "sha256": "45bb2c646469219a80672f69c4d8b66caaf44bbaf0f6b87e4e34b9a3e25b8ede",
    "bytes": 621406,
    "translated": 7445,
-   "total": 8500,
-   "percent": 87.6,
+   "total": 8699,
+   "percent": 85.6,
    "updated": "2026-12-08T00:00:46Z"
   },
   {
@@ -83,8 +83,8 @@
    "sha256": "a4ad207723733be7697f17d002b6a8c9bf60a3a3272b53c9465cf22074a05cae",
    "bytes": 814697,
    "translated": 7445,
-   "total": 8500,
-   "percent": 87.6,
+   "total": 8699,
+   "percent": 85.6,
    "updated": "2026-12-08T00:00:46Z"
   },
   {
@@ -97,8 +97,8 @@
    "sha256": "46168c2f001971ea2530304c2a8f2c3c5eaf09d8e89c100d57c55357b1ce416d",
    "bytes": 623983,
    "translated": 7445,
-   "total": 8500,
-   "percent": 87.6,
+   "total": 8699,
+   "percent": 85.6,
    "updated": "2026-12-08T00:00:46Z"
   }
  ]
